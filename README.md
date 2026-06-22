@@ -26,7 +26,6 @@
 | ⛏️ **Mining Cost Tracker** | Estimate the cost to mine 1 BTC | [Open →](https://yukieliot.com/bitcoin-mining-cost-tracker.php) |
 | 🔑 **Seed Phrase Generator** | Offline BIP-39 learning tool | [Open →](https://yukieliot.com/bitcoin-seed-phrase-generator.php) |
 | 🧮 **AI Leaderboard** | LLM rankings for coding, math, reasoning | [Open →](https://yukieliot.com/ai-leaderboard.php) |
-| 📈 **Polymarket Chart Viewer** | Chart prediction-market price history | [Open →](https://yukieliot.com/polymarket.php) |
 | 📻 **Radio** | Web radio streams for focus & relaxing | [Open →](https://yukieliot.com/radios.php) |
 | 💬 **Timeline** | Public community timeline | [Open →](https://yukieliot.com/timeline/) |
 
